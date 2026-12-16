@@ -36,6 +36,8 @@ FORMS_IN_REPORT = ["001", "002", "003", "040"]   # які форми зводи�
 RAW_DIR = ROOT / "raw_data"
 DERZHSTAT_SOURCES = [                     # папки/архіви Держстату (data.gov.ua)
     RAW_DIR / "forms2022",
+    # RAW_DIR / "fin_zvit_2023_ric_…",   # архів за 2023 р. з того самого набору на data.gov.ua
+    # RAW_DIR / "fin_zvit_2024_ric_…",   # архів за 2024 р.
     RAW_DIR / "fin_zvit_2025_ric_-2026-01-01_2026-10-08",
 ]
 OPENDATABOT_DIR = RAW_DIR / "opendatabot"   # xlsx зі звітністю за 2023 р. + таблиці «Фінансові показники» з сайту
